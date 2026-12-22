@@ -104,8 +104,10 @@ export const MEMBERS = [
     ]
   },
   {
-    key: 'senioradvisors',
-    title: 'Senior Advisors',
+    key: 'members',
+    title: 'Members',
+    // Each member's `title` is their role: 'Senior Advisor', 'Project Manager' or 'Analyst'.
+    // Keep members grouped in that order.
     members: [
       {
         name: 'Cyrus Desai',
@@ -166,13 +168,7 @@ export const MEMBERS = [
           email: 'bigpanda@umich.edu',
           linkedin: 'https://www.linkedin.com/in/vinwu1/'
         }
-      }
-    ]
-  },
-  {
-    key: 'analysts',
-    title: 'Analysts',
-    members: [
+      },
       {
         name: 'Abhinav Ramanathan',
         title: 'Analyst',
