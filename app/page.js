@@ -233,7 +233,7 @@ export default function Home() {
         <motion.div {...fadeInUp}>
           <SectionHeader>Our Sponsors</SectionHeader>
 
-          <div className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-10 items-center justify-items-center">
+          <div className="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-10 items-center justify-items-center">
 
             <div className="relative flex items-center justify-center h-28 w-full rounded-2xl border border-white/10 bg-white/[0.02] p-6 hover:bg-white/[0.04] transition">
               <img
@@ -263,6 +263,14 @@ export default function Home() {
               <img
                 src="/sponsors/LSA-SG.webp"
                 alt="LSA Student Government"
+                className="h-full w-full object-contain"
+              />
+            </div>
+
+            <div className="relative flex items-center justify-center h-28 w-full rounded-2xl border border-white/10 bg-white/[0.02] p-6 hover:bg-white/[0.04] transition">
+              <img
+                src="/sponsors/lsa-hub.webp"
+                alt="LSA Hub"
                 className="h-full w-full object-contain"
               />
             </div>
