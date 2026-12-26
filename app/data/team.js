@@ -356,15 +356,6 @@ export const MEMBERS = [
         }
       },
       {
-        name: 'Ethan Peterson',
-        title: 'Analyst',
-        grade: 'Junior',
-        links: {
-          email: 'ethpet@umich.edu',
-          linkedin: 'https://www.linkedin.com/in/ethan-robert-peterson/'
-        }
-      },
-      {
         name: 'Evan Fitzjohn',
         title: 'Analyst',
         grade: 'Senior',
